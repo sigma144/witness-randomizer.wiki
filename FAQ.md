@@ -22,6 +22,9 @@ A: This happens because the randomizer dynamically allocates new process memory,
 **Q: The game crashes immediately every time I open the game.**<br>
 A: Your save file probably got corrupted somehow. You will have to go into your AppData and delete the most recent save. Fortunately, the game auto-saves at certain intervals so you shouldn't lose all your progress. I haven't had this happen on the current release, but you never know.
 
+**Q: Are environmental puzzles affected by the randomizer?**<br>
+A: Some optional environmental puzzles will become unsolvable under randomization. However, all square/rectangular puzzle panels should be solvable.
+
 **Q: Why isn't the greenhouse randomized?**<br>
 A: Unlike most other puzzles in the game, the puzzles in the greenhouse are pre-rendered onto the background. Until I find a way to deal with this, none of those puzzles can be changed.
 
