@@ -168,16 +168,6 @@ Remember, stars are considered correct if they are paired with a symbol of the s
 For an eraser to erase a star of its own color, you must put other symbols of that color in the same group.
 </details>
 
-Laser puzzle
-<details>
-<summary>Hint #1</summary>
-The white star can't be erased by the white eraser. But the white star must be erased, since it has no symbol to pair with.
-</details>
-<details>
-<summary>Hint #2</summary>
-Two or more erasers can erase each other.
-</details>
-
 ## Swamp
 Negative Poly Puzzles
 <details>
