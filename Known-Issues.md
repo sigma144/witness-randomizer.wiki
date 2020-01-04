@@ -1,31 +1,144 @@
-# Normal
+# Normal Difficulty
+
+## Desert
+<details>
+<summary>Outside rotating panel: It seems to move faster than usual.</summary>
+This was done to reduce waiting time. If you have trouble getting to the right perspective quick enough, activate the rotation control from a distance.
+</details>
+
+## Jungle
+<details>
+<summary>Dot puzzles: The wall was popped up even though I didn't solve the previous puzzles.</summary>
+Since the previous puzzles aren't randomized, I popped the wall up ahead of time so that you can skip them.
+</details>
+
+## Keep
+<details>
+<summary>Last puzzle: I solved it, but the laser didn't turn on.</summary>
+You must also solve the pressure plate side.
+</details>
+<details>
+<summary>Last puzzle: I understand the puzzle, but the correct path isn't a valid solution.</summary>
+There must have been an alternate solution to one of the other puzzles that would result in a correct path.
+</details>
+
+## Mountain
+(None)
+
+## Quarry
+<details>
+<summary>Multi-eraser puzzle: The erasers aren't erasing all the symbols.</summary>
+Multiple erasers have weird behavior in The Witness. However, there is a consistent solution. Check the "Hints" wiki page if you can't figure out what to do.
+</details>
+
+## Swamp
+<details>
+<summary>Negative Poly Puzzles: The game sometimes won't accept a solution even though it should be correct.</summary>
+The game won't accept any solution that requires polyominoes to extend past the edges of the grid. Find a solution that allows all polyominoes to stay inside the grid. The algorithm that generates these types of puzzles should guarantee that such a solution exists.
+</details>
+
+## Symmetry
+<details>
+<summary>Last puzzle before the laser: The symmetry doesn't seem right.</summary>
+This puzzle throws a curveball, just like in the original game.
+</details>
+
+## Town
+<details>
+<summary>Church Star Door: When I solved it, the door didn't open.</summary>
+This is because the perspective puzzle behind it isn't randomized. So instead, I just had the church door directly turn on the wire to the tower.
+</details>
+<details>
+<summary>Red glare panel: Solving it did nothing.</summary>
+The door was already opened for you, since none of the puzzles in that series are randomized.
+</details>
+
+## Treehouse
+(None)
 
 ## Tutorial
 (None)
 
-## Symmetry
-**Last puzzle before the laser: The symmetry doesn't seem right.**
-
-- This puzzle throws a curveball, just like in the original game.
-
-## Desert
-**Outside rotating panel: It seems to move faster than usual.**
-
-- This was done to reduce waiting time. If you have trouble getting to the right perspective quick enough, activate the rotation control from a distance.
-
-## Quarry
+## Vaults
 (None)
 
+
+
+
+# Expert Difficulty
+
+## Desert
+<details>
+<summary>Outside rotating panel: It seems to move faster than usual.</summary>
+This was done to reduce waiting time. If you have trouble getting to the right perspective quick enough, activate the rotation control from a distance.
+</details>
+
+## Jungle
+<details>
+<summary>Dot puzzles: The wall was popped up even though I didn't solve the previous puzzles.</summary>
+Since the previous puzzles aren't randomized, I popped the wall up ahead of time so that you can skip them.
+</details>
+
 ## Keep
-**Last puzzle: I solved it, but the laser didn't turn on.**
+<details>
+<summary>Purple Pressure Plates: The only valid solution requires passing through an obstructed edge.</summary>
+This is intentional. You'll need to think outside the box to progress.
+</details>
+<details>
+<summary>Green Pressure Plates: The only valid solution is not doable because of having to step on a certain edge when entering the grid.</summary>
+This is intentional. You'll need to think outside the box to progress.
+</details>
+<details>
+<summary>Blue Pressure Plates: The symmetry isn't working.</summary>
+I removed the symmetry for this puzzle.
+</details>
+<details>
+<summary>Last puzzle: When I got to the top, the panel wasn't turned on.</summary>
+You must solve all four pressure plate puzzles for the panel to activate.
+</details>
+<details>
+<summary>Last puzzle: I solved it, but the laser didn't turn on.</summary>
+You must also solve the pressure plate side.
+</details>
+<details>
+<summary>Last puzzle: I understand the puzzle, but the correct path isn't a valid solution.</summary>
+There must have been an alternate solution to one of the other puzzles that would result in a correct path.
+</details>
 
-- You must also solve the pressure plate side.
+## Mountain
+<details>
+<summary>Dual Bridge Puzzle: I erased my bridge and got stranded on the other side.</summary>
+The puzzle is solvable from that side.
+</details>
 
-**Last puzzle: I understand the puzzle, but the correct path isn't a valid solution.**
-
-- There must have been an alternate solution to one of the other puzzles that would result in a correct path.
+## Quarry
+<details>
+<summary>Triangle Puzzles: The triangles don't disappear when they are erased.</summary>
+I don't know why this happens. However, the game will still treat the triangles as erased.
+</details>
 
 ## Swamp
+<details>
+<summary>Negative Poly Puzzles: The game sometimes won't accept a solution even though it should be correct.</summary>
+The game won't accept any solution that requires polyominoes to extend past the edges of the grid. Find a solution that allows all polyominoes to stay inside the grid. The process that generates these types of puzzles should guarantee that such a solution exists.
+</details>
 
+## Symmetry
+<details>
+<summary>Glass factory symmetry: One puzzle doesn't accept my solution for some reason.</summary>
+There is a reason for this. Check the "Hints" wiki page for more information.
+</details>
 
-# Expert
+## Town
+<details>
+<summary>Yellow Glass Door: When I solved it, the door didn't open.</summary>
+This is intentional. In expert mode, the church star door opens the yellow glass door.
+</details>
+<details>
+<summary>The tower door connected to the perspective puzzle won't open.</summary>
+You have to solve the RGB room in the other building.
+</details>
+<details>
+<summary>Red glare panel: Solving it did nothing.</summary>
+The door was already opened for you, since none of the puzzles in that series are randomized.
+</details>
