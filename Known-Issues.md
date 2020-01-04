@@ -19,7 +19,7 @@ You must also solve the pressure plate side.
 </details>
 <details>
 <summary>Last puzzle: I understand the puzzle, but the correct path isn't a valid solution.</summary>
-There must have been an alternate solution to one of the other puzzles that would result in a correct path.
+There must be an alternate solution to one of the other puzzles that would result in a correct path.
 </details>
 
 ## Mountain
@@ -102,7 +102,7 @@ You must also solve the pressure plate side.
 </details>
 <details>
 <summary>Last puzzle: I understand the puzzle, but the correct path isn't a valid solution.</summary>
-There must have been an alternate solution to one of the other puzzles that would result in a correct path.
+There must be an alternate solution to one of the other puzzles that would result in a correct path.
 </details>
 
 ## Mountain
