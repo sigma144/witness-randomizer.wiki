@@ -142,3 +142,9 @@ You have to solve the RGB room in the other building.
 <summary>Red glare panel: Solving it did nothing.</summary>
 The door was already opened for you, since none of the puzzles in that series are randomized.
 </details>
+
+## Vaults
+<details>
+<summary>Shipwreck: The dot sizes seem to make this puzzle impossible.
+The puzzle is still possible. Check the "Hints" wiki page for more information.
+</details>
