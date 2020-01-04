@@ -6,7 +6,7 @@
 ## Symmetry
 **Last puzzle before the laser: The symmetry doesn't seem right.**
 
-- It's supposed to be like that. This puzzle throws a curveball, just like in the original game.
+- This puzzle throws a curveball, just like in the original game.
 
 ## Desert
 **Outside rotating panel: It seems to move faster than usual.**
