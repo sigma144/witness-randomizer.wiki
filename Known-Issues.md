@@ -35,6 +35,7 @@ Multiple erasers have weird behavior in The Witness. However, there is a consist
 <details>
 <summary>Negative Poly Puzzles: The game sometimes won't accept a solution even though it should be correct.</summary>
 The game won't accept any solution that requires polyominoes to extend past the edges of the grid. Find a solution that allows all polyominoes to stay inside the grid. The algorithm that generates these types of puzzles should guarantee that such a solution exists.
+[[https://github.com/sigma144/witness-randomizer/blob/master/polyex.png]]
 </details>
 
 ## Symmetry
@@ -125,6 +126,7 @@ I don't know why this happens. However, the game will still treat the triangles 
 <details>
 <summary>Negative Poly Puzzles: The game sometimes won't accept a solution even though it should be correct.</summary>
 The game won't accept any solution that requires polyominoes to extend past the edges of the grid. Find a solution that allows all polyominoes to stay inside the grid. The process that generates these types of puzzles should guarantee that such a solution exists.
+[[https://github.com/sigma144/witness-randomizer/blob/master/polyex.png]]
 </details>
 
 ## Symmetry
