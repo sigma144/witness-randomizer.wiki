@@ -147,6 +147,18 @@ You have to solve the RGB room in the other building.
 The door was already opened for you, since none of the puzzles in that series are randomized.
 </details>
 
+## Treehouse
+<details>
+<summary>Orange bridge: One of the panels didn't turn on.</summary>
+This is intentional. However, there is still a way to get to the laser. The panel will turn itself on when you activate the laser.
+</details>
+
+## Tutorial
+<details>
+<summary>Two-exit puzzle: One of the exits seems inaccessible.</summary>
+This is intentional. Take a look around and try to find a way to get around this.
+</details>
+
 ## Vaults
 <details>
 <summary>Shipwreck: The dot sizes seem to make this puzzle impossible.</summary>
