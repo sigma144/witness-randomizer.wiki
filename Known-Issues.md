@@ -110,6 +110,10 @@ There must be an alternate solution to one of the other puzzles that would resul
 <summary>Dual Bridge Puzzle: I erased my bridge and got stranded on the other side.</summary>
 The puzzle is solvable from that side.
 </details>
+<details>
+<summary>Mountain Floor: Discontinuous shapes don't work.</summary>
+I don't know how to fix this. However, the intended solution shouldn't require discontinuous shapes.
+</details>
 
 ## Quarry
 <details>
