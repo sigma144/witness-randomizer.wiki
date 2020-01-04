@@ -145,6 +145,6 @@ The door was already opened for you, since none of the puzzles in that series ar
 
 ## Vaults
 <details>
-<summary>Shipwreck: The dot sizes seem to make this puzzle impossible.
+<summary>Shipwreck: The dot sizes seem to make this puzzle impossible.</summary>
 The puzzle is still possible. Check the "Hints" wiki page for more information.
 </details>
