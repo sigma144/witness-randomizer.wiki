@@ -156,7 +156,7 @@ This is intentional. However, there is still a way to get to the laser. The pane
 ## Tutorial
 <details>
 <summary>Two-exit puzzle: One of the exits seems inaccessible.</summary>
-This is intentional. Take a look around and try to find a way to get around this.
+This is intentional. There is a special trick to getting out of the tutorial area. See the "Hints" wiki page if you are still stuck.
 </details>
 
 ## Vaults
