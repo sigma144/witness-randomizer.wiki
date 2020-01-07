@@ -267,7 +267,7 @@ Look at the panel controlling the laser door. It is different than before.
 Tutorial Vault
 <details>
 <summary>Hint #1</summary>
-The tutorial puzzles nearby can give you information that is useful for solving the vault.
+You should solve the other puzzles in this area before attempting this puzzle.
 </details>
 <details>
 <summary>Hint #2</summary>
