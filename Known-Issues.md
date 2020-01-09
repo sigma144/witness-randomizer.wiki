@@ -96,6 +96,16 @@ I removed the symmetry for this puzzle.
 <details>
 <summary>Last puzzle: When I got to the top, the panel wasn't turned on.</summary>
 You must solve all four pressure plate puzzles for the panel to activate.
+
+If you're certain you solved all four of them correctly and the panel still won't turn on, perform the following steps:
+
+1. Close and reopen the game.
+
+2. Reset and solve the blue puzzle the normal way.
+
+3. Climb the tower and solve the laser puzzle the normal way.
+
+4. Re-randomize. 
 </details>
 <details>
 <summary>Last puzzle: I solved it, but the laser didn't turn on.</summary>
