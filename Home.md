@@ -10,4 +10,4 @@ Welcome to the Witness Random Puzzle Generator wiki! Please check out one of the
 
 If want to know how to use the randomizer, please consult the repository [README](https://github.com/sigma144/witness-randomizer/blob/master/README.md).
 
-![](https://github.com/sigma144/witness-randomizer/blob/master/examples.png)
+![](https://github.com/sigma144/witness-randomizer/blob/master/example.png)
