@@ -23,7 +23,7 @@ A: Open the randomizer and run it again to restore your puzzles.
 A: This happens because the randomizer dynamically allocates new process memory. This causes certain pointers to become invalid when loading a new save file. Open the game back up after it crashes and you will be able to load or start a new game.
 
 **Q: The game crashes immediately every time I open the game.**<br>
-A: Your save file probably got corrupted somehow. You will have to go into your AppData and delete the most recent save. Fortunately, the game auto-saves at certain intervals so you shouldn't lose all your progress. I haven't had this happen on the current release, but you never know.
+A: Your save file probably got corrupted somehow. You will have to go into your AppData and delete the most recent save. Fortunately, the game auto-saves at certain intervals so you shouldn't lose all your progress. I have never had this happen on the current release, but I included these instructions just in case.
 
 **Q: Are environmental puzzles affected by the randomizer?**<br>
 A: Some optional environmental puzzles will become unsolvable under randomization. However, all square/rectangular puzzle panels should be solvable.
