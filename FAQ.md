@@ -5,7 +5,7 @@ A: It will not affect your previous save data. Only the save file you randomize 
 A: The randomizer works on the most recent Windows/PC version of The Witness on Steam or Epic Games Store.
 
 **Q: What puzzles are randomized?**<br>
-A: Tutorial, Symmetry, Quarry, Swamp, Treehouse, Mountain, and Caves are fully randomized. Town, Jungle, Keep are all randomized except for environmental puzzles. Desert panels are swapped around. Greenhouse could not be randomized, despite my best efforts.
+A: Tutorial, Symmetry, Quarry, Swamp, Treehouse, Mountain, and Caves are fully randomized. Town, Jungle, and Keep are all randomized except for environmental puzzles. Desert panels are swapped around. Greenhouse could not be randomized, despite my best efforts.
 
 **Q: Why are several lasers turned on at the start of the game?**<br>
 A: Areas that weren't randomized will give you a free laser when you solve certain optional puzzles. I would have liked them to turn on at the very start, but couldn't figure out how to trigger them without actually solving a puzzle.
