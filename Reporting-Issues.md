@@ -1,6 +1,6 @@
 **Please check the "Known Issues" page before reporting an issue with a puzzle. Your concern may already be addressed there.**
 
-When reporting an issue with a puzzle, please go to the "Issues" tab and provide following information:
+When reporting an issue with a puzzle, please go to the "Issues" tab and provide the following information:
 - The seed and difficulty
 - The location of the puzzle; for example, "Treehouse, green bridge, 5th puzzle"
 - (Optional) If possible, link to a screenshot of the puzzle
