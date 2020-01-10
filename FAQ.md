@@ -20,7 +20,7 @@ A: The game must be running in the background to be able to launch the randomize
 A: Open the randomizer and run it again to restore your puzzles.
 
 **Q: When I chose "Load Game" or "New Game" on the pause menu, the game crashed.**<br>
-A: This happens because the randomizer dynamically allocates new process memory, causing some pointers to not be compatible between saves. Open the game back up after it crashes and you will be able to load or start a new game.
+A: This happens because the randomizer dynamically allocates new process memory. This causes certain pointers to become invalid when loading a new save file. Open the game back up after it crashes and you will be able to load or start a new game.
 
 **Q: The game crashes immediately every time I open the game.**<br>
 A: Your save file probably got corrupted somehow. You will have to go into your AppData and delete the most recent save. Fortunately, the game auto-saves at certain intervals so you shouldn't lose all your progress. I haven't had this happen on the current release, but you never know.
