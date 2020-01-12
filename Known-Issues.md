@@ -97,6 +97,8 @@ I removed the symmetry for this puzzle.
 <summary>Last puzzle: When I got to the top, the panel wasn't turned on.</summary>
 You must solve all four pressure plate puzzles for the panel to activate.
 
+*NOTE: A bug causing the panel to not activate when it is supposed to has been patched in version 1.0.1. If you are using version 1.0, please download the latest release and verify the issue still exists before continuing with any of the steps below.*
+
 If you're certain you solved all four of them correctly and the panel still won't turn on, perform the following steps:
 
 1. Close and reopen the game.
