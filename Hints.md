@@ -141,6 +141,12 @@ This puzzle uses a gimmick that is also used in other puzzles in the Keep.
 </details>
 
 ## Mountain
+Mountain Seal (Perspective)
+<details>
+<summary>Hint #1</summary>
+The correct perspective for one of the locks may require going between a statue's legs.
+</details>
+
 Dual Bridge Puzzle
 <details>
 <summary>Hint #1</summary>
