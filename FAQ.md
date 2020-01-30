@@ -14,7 +14,7 @@ A: Areas that weren't randomized will give you a free laser when you solve certa
 A: Check the "Info/Known Issues" wiki page to see if your concern is addressed there. If possible, also run the puzzle on the solver. If neither of these provide any help, close the game, then reopen it. Solve the puzzle the normal way, then run the randomizer again. For instructions on how to report the bug, please see the page titled "Reporting Issues".
 
 **Q: When I launch the program, I get a "Process not found in RAM" error.**<br>
-A: The game must be running in the background to be able to launch the randomizer. 
+A: The game must be running in the background to be able to launch the randomizer. Also, make sure the game executable is named "witness64_d3d11.exe".
 
 **Q: When I came back to continue playing after quitting, all the puzzles were reset.**<br>
 A: Open the randomizer and run it again to restore your puzzles.
