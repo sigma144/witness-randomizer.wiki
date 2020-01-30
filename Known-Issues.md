@@ -181,8 +181,10 @@ The puzzle is still possible. Check the "Hints" wiki page for more information.
 
 # Known Problem Seeds
 
-These seeds cause problems in the current version and cannot be used until I fix the underlying issue:
+These seeds cause problems in the current version and cannot be used until I fix the underlying issues.
 
-**Normal:** 6933, 7224 (infinite loop, probably many more with the same issue)
+This is not a comprehensive list - there are probably many more seeds with the same issues.
 
-**Expert:** None yet
+**Normal:** 6933, 7224 (infinite loop after jungle puzzles)
+
+**Expert:** 16580 (infinite loop after jungle puzzles)
