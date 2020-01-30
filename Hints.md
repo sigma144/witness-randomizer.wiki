@@ -4,7 +4,19 @@
 (None)
 
 ## Jungle
-(None)
+<details>
+<summary>Dot puzzle sound cues (for hearing impaired)</summary>
+
+Puzzle #1 & #2: HIGH, LOW
+
+Puzzle #3: MID, MID, HIGH, MID, LOW
+
+Puzzle #4 (two cues): LOW, MID, MID, HIGH, LOW / HIGH, MID, HIGH, LOW
+
+Puzzle #5 (two cues): HIGH, HIGH, LOW, MID, LOW / MID, MID, HIGH, MID, LOW
+
+Puzzle #6 (two cues): HIGH, LOW, HIGH, LOW, MID / LOW, MID, HIGH, LOW, HIGH
+</details>
 
 ## Keep
 Last puzzle (top of tower)
@@ -86,6 +98,7 @@ The two sound cues are LOW, HIGH, MID and MID, LOW, MID, HIGH.
 
 ## Jungle
 Dot puzzles
+
 <details>
 <summary>Hint #1</summary>
 The second puzzle teaches you that both lines may follow the same sound cue.
@@ -93,6 +106,19 @@ The second puzzle teaches you that both lines may follow the same sound cue.
 <details>
 <summary>Hint #2</summary>
 Remember that some sound cues may be red herrings.
+</details>
+<details>
+<summary>Dot puzzle sound cues (for hearing impaired)</summary>
+
+Puzzle #1 & #2: HIGH, LOW
+
+Puzzle #3: MID, MID, HIGH, MID, LOW
+
+Puzzle #4 (two cues): LOW, MID, MID, HIGH, LOW / HIGH, MID, HIGH, LOW
+
+Puzzle #5 (two cues): HIGH, HIGH, LOW, MID, LOW / MID, MID, HIGH, MID, LOW
+
+Puzzle #6 (two cues): HIGH, LOW, HIGH, LOW, MID / LOW, MID, HIGH, LOW, HIGH
 </details>
 
 ## Keep
