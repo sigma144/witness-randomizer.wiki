@@ -178,3 +178,11 @@ There is a special trick to getting out of the tutorial area on expert mode. See
 <summary>Shipwreck: The dot sizes seem to make this puzzle impossible.</summary>
 The puzzle is still possible. Check the "Hints" wiki page for more information.
 </details>
+
+# Known Problem Seeds
+
+These seeds cause problems in the current version and cannot be used until I fix the underlying issue:
+
+**Normal:** 6933, 7224 (infinite loop, probably many more with the same issue)
+
+**Expert:** None yet
