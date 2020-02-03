@@ -1,3 +1,11 @@
+# Randomizer Freezing
+
+I have found that there are a number of seeds that cause the randomizer to freeze. If this happens, close both the game and randomizer, restart them, and try again.
+
+# Game Crashing
+
+Occasionally, something might go wrong and the game might crash. If this happens, reload the game and randomize again. It should put you very close to where you were when it crashed.
+
 # Normal Difficulty
 
 ## Desert
