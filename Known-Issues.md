@@ -1,6 +1,6 @@
 # Randomizer Freezing
 
-I have found that there are a number of seeds that cause the randomizer to freeze. If this happens, close both the game and randomizer, restart them, and try again.
+I have found that there are a number of seeds that cause the randomizer to freeze. (One freezing issue has been fixed in 1.0.6) If this happens, close both the game and randomizer, restart them, and try again.
 
 # Game Crashing
 
