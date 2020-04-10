@@ -2,7 +2,7 @@
 A: It will not affect your previous save data. Only the save file you randomize on will be affected. To prevent accidental corruption of save data, the randomizer will only operate on an unplayed or prevously randomized save file.
 
 **Q: Will this work on all versions of The Witness?**<br>
-A: The randomizer works on the most recent Windows/PC version of The Witness on Steam, Epic Games Store, or Good Old Games.
+A: The randomizer works on the most recent Windows/PC version of The Witness on Steam, Epic Games Store, or GOG.
 
 **Q: What puzzles are randomized?**<br>
 A: Tutorial, Symmetry, Quarry, Swamp, Treehouse, Mountain, and Caves are fully randomized. Town, Jungle, and Keep are all randomized except for environmental puzzles. Desert panels are swapped around. Greenhouse could not be randomized, despite my best efforts.
