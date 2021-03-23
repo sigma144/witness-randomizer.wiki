@@ -5,7 +5,7 @@
 
 ## Jungle
 <details>
-<summary>Dot puzzle sound cues (for hearing impaired)</summary>
+<summary>Dot puzzle sound cues</summary>
 
 Puzzle #1 & #2: HIGH, LOW
 
@@ -108,7 +108,7 @@ The second puzzle teaches you that both lines may follow the same sound cue.
 Remember that some sound cues may be red herrings.
 </details>
 <details>
-<summary>Dot puzzle sound cues (for hearing impaired)</summary>
+<summary>Dot puzzle sound cues</summary>
 
 Puzzle #1 & #2: HIGH, LOW
 
