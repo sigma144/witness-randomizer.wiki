@@ -4,7 +4,7 @@ Certain areas that are non-random can be skipped. This list shows which optional
 
 * **Greenhouse Laser:** Solve Dots Tutorial Set, Town Crate Discard, or Mountainside Discard
 
-* **Monastery Laser:** Activation panel is turned on upon randomizing, so you can just go over and activate it. Or solve Desert Discard or Treehouse Green Bridge Discard. 
+* **Monastery Laser:** Activation panel is turned on upon randomizing, so you can just go over and activate it. Or solve Symmetry Laser Orange 3, Desert Discard, or Treehouse Green Bridge Discard. 
 
 * **Town Environmental Set:** Solve Behind Tutorial Discard, Symmetry Rooftop Discard, Symmetry Island Optional Set, or Theater Discard
 
