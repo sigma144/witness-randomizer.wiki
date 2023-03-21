@@ -313,7 +313,7 @@ You should complete the symmetry and jungle areas before attempting this puzzle.
 </details>
 <details>
 <summary>Hint #2</summary>
-The two sound cues are LOW, HIGH, MID and MID, LOW, MID, HIGH.
+The two sound cues are LOW, HIGH, MID and MID, LOW, MID, HIGH. Try having your drawn line collect the orange dots and the symmetry line collect the pink.
 </details>
 <details>
 <summary>Hint #3</summary>
